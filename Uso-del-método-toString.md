@@ -2,4 +2,6 @@
 * El método toString nos permite mostrar la información completa de un objeto, es decir, el valor de sus atributos.
 * El método toString() se usa para crear una representación de String de un objeto utilizando el contenido del objeto. Este método debe ser anulado al escribir su clase. toString() se llama implícitamente cuando un objeto se concatena a una cadena como en "hello " + anObject .
 ![toString](https://github.com/ProgOrientadaObjetos-P-AA2020/tarea-autonomo-clase04-1bimestre-stevejr23/blob/master/toString.png?raw=true)
+* Cuando se utiliza println() , el método toString() del objeto se llama implícitamente. Por lo tanto, estas declaraciones hacen lo mismo:
 ![toString](https://github.com/ProgOrientadaObjetos-P-AA2020/tarea-autonomo-clase04-1bimestre-stevejr23/blob/master/toString2.png?raw=true)
+* Si el toString() no se reemplaza en la clase de User mencionada anteriormente, System.out.println(user) puede devolver User@659e0bfd o una cadena similar casi sin información útil, excepto el nombre de la clase. Esto se debe a que la llamada usará la implementación toString() de la clase de Object Java base que no sabe nada sobre la estructura de la clase de User o las reglas de negocios. Si desea cambiar esta funcionalidad en su clase, simplemente anule el método.
