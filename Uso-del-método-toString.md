@@ -5,3 +5,7 @@
 * Cuando se utiliza println() , el método toString() del objeto se llama implícitamente. Por lo tanto, estas declaraciones hacen lo mismo:
 ![toString](https://github.com/ProgOrientadaObjetos-P-AA2020/tarea-autonomo-clase04-1bimestre-stevejr23/blob/master/toString2.png?raw=true)
 * Si el toString() no se reemplaza en la clase de Usometodo mencionada anteriormente, System.out.println(name) puede devolver User@659e0bfd o una cadena similar casi sin información útil, excepto el nombre de la clase. Esto se debe a que la llamada usará la implementación toString() de la clase de Object Java base que no sabe nada sobre la estructura de la clase de Usometodo o las reglas de negocios. Si desea cambiar esta funcionalidad en su clase, simplemente anule el método.
+## Bibliografía
+* Berenguer, M. C. (2019, marzo 22). ▷ Aprende a utilizar el método toString() en Java. Recuperado de https://javautodidacta.es/metodo-tostring-java/
+* Java Language - método toString () | java Tutorial Recuperado de https://riptutorial.com/es/java/example/568/metodo-tostring---
+* Método toString para clases en Java | Disco Duro de Roer(25,noviembre,2013) Recuperado de https://www.discoduroderoer.es/funcion-tostring-para-clases-en-java/
